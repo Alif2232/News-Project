@@ -1,0 +1,306 @@
+{
+  "news": [
+    {
+      "id": 1,
+      "title": "Tech Giants Report Record Earnings as AI Investments Pay Off",
+      "slug": "tech-giants-record-earnings-ai",
+      "excerpt": "Major technology companies have announced exceptional quarterly results, with artificial intelligence products driving significant revenue growth across the sector.",
+      "content": "Major technology companies have announced exceptional quarterly results, with artificial intelligence products driving significant revenue growth across the sector.\n\nThe earnings season has been marked by optimistic forecasts from executives who point to the transformative potential of AI-powered products and services. Cloud computing divisions, in particular, have seen accelerated growth as enterprises rush to adopt generative AI capabilities.\n\nIndustry analysts note that the current AI boom represents a fundamental shift in how businesses approach technology investments. Companies that have been developing AI capabilities for years are now seeing those investments translate into tangible revenue streams.\n\nThe market has responded positively to these announcements, with tech stocks reaching new highs. However, some analysts caution that the rapid growth rate may not be sustainable in the long term as the market matures.",
+      "category": "Technology",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800",
+      "author": {
+        "name": "Sarah Chen",
+        "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100",
+        "bio": "Senior Technology Reporter"
+      },
+      "publishedAt": "2024-12-19T08:00:00Z",
+      "readTime": 5,
+      "featured": true,
+      "trending": true,
+      "views": 15420,
+      "tags": [
+        "AI",
+        "Tech",
+        "Earnings",
+        "Stocks"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Global Markets Rally on Fed's Interest Rate Decision",
+      "slug": "global-markets-rally-fed-decision",
+      "excerpt": "Stock markets worldwide surged after the Federal Reserve signaled a pause in interest rate hikes, boosting investor confidence.",
+      "content": "Stock markets worldwide surged after the Federal Reserve signaled a pause in interest rate hikes, boosting investor confidence and driving major indices to new highs.\n\nThe central bank's decision came amid signs of cooling inflation and a resilient labor market, suggesting a potential soft landing for the economy. Traders had been anticipating this move for weeks, but the decisive language from Fed officials exceeded expectations.\n\nBond yields fell sharply following the announcement, with the 10-year Treasury yield dropping to its lowest level in months. This decline in borrowing costs is expected to benefit both consumers and businesses, potentially spurring increased economic activity.\n\nInternational markets followed Wall Street's lead, with European and Asian indices posting significant gains in overnight trading.",
+      "category": "Markets",
+      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800",
+      "author": {
+        "name": "Michael Torres",
+        "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100",
+        "bio": "Financial Markets Editor"
+      },
+      "publishedAt": "2024-12-19T07:30:00Z",
+      "readTime": 4,
+      "featured": false,
+      "trending": true,
+      "views": 12354,
+      "tags": [
+        "Fed",
+        "Markets",
+        "Interest Rates",
+        "Economy"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Electric Vehicle Sales Surge 40% in Q4 Amid New Model Launches",
+      "slug": "ev-sales-surge-q4",
+      "excerpt": "The electric vehicle market continues its rapid expansion with several automakers reporting record quarterly deliveries.",
+      "content": "The electric vehicle market continues its rapid expansion with several automakers reporting record quarterly deliveries and ambitious plans for 2025.\n\nConsumer adoption has accelerated as charging infrastructure expands and new models offer improved range and features at competitive price points. The average EV now offers over 300 miles of range, addressing one of the primary concerns of potential buyers.\n\nTraditional automakers are ramping up their electric offerings, with several announcing plans to phase out internal combustion engines entirely within the next decade. This shift is creating new opportunities in the supply chain, particularly for battery manufacturers and raw material suppliers.\n\nGovernment incentives continue to play a crucial role in driving adoption, with tax credits and rebates making EVs more accessible to mainstream consumers.",
+      "category": "Business",
+      "image": "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=800",
+      "author": {
+        "name": "Emily Watson",
+        "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100",
+        "bio": "Automotive Industry Analyst"
+      },
+      "publishedAt": "2024-12-18T14:00:00Z",
+      "readTime": 6,
+      "featured": false,
+      "trending": true,
+      "views": 9870,
+      "tags": [
+        "EV",
+        "Tesla",
+        "Automotive",
+        "Green Energy"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Climate Summit Reaches Historic Agreement on Carbon Emissions",
+      "slug": "climate-summit-historic-agreement",
+      "excerpt": "World leaders have committed to ambitious new targets for reducing greenhouse gas emissions by 2030.",
+      "content": "World leaders have committed to ambitious new targets for reducing greenhouse gas emissions by 2030, marking a significant breakthrough in international climate negotiations.\n\nThe agreement includes binding commitments from major industrial nations and establishes a new framework for financing climate adaptation in developing countries. Negotiators worked through the night to bridge differences between wealthy and developing nations.\n\nEnvironmental groups have cautiously welcomed the deal while noting that implementation will be crucial to achieving the stated goals. The agreement includes provisions for regular progress reviews and penalties for non-compliance.\n\nFinancial markets are already responding to the new climate commitments, with renewable energy stocks rising and fossil fuel companies facing increased scrutiny from investors.",
+      "category": "World",
+      "image": "https://images.unsplash.com/photo-1569163139599-0f4517e36f51?w=800",
+      "author": {
+        "name": "David Park",
+        "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100",
+        "bio": "Environmental Correspondent"
+      },
+      "publishedAt": "2024-12-18T10:00:00Z",
+      "readTime": 7,
+      "featured": false,
+      "trending": false,
+      "views": 8540,
+      "tags": [
+        "Climate",
+        "Environment",
+        "Politics",
+        "Global"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Cryptocurrency Market Cap Reaches $3 Trillion Milestone",
+      "slug": "crypto-market-3-trillion",
+      "excerpt": "Digital assets continue their remarkable recovery with Bitcoin leading the charge above $100,000.",
+      "content": "Digital assets continue their remarkable recovery with Bitcoin leading the charge above $100,000, pushing the total cryptocurrency market capitalization beyond $3 trillion for the first time.\n\nInstitutional adoption has been a key driver of the rally, with major asset managers launching Bitcoin ETFs and corporations adding crypto to their balance sheets. The regulatory landscape has also become clearer, giving investors more confidence in the long-term viability of digital assets.\n\nEthereum and other major altcoins have also seen significant gains, with the decentralized finance sector experiencing renewed interest. Trading volumes have reached levels not seen since the 2021 bull market.\n\nAnalysts remain divided on the sustainability of the current rally, with some predicting further gains while others warn of potential volatility ahead.",
+      "category": "Crypto",
+      "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?w=800",
+      "author": {
+        "name": "Alex Kim",
+        "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100",
+        "bio": "Cryptocurrency Reporter"
+      },
+      "publishedAt": "2024-12-17T16:00:00Z",
+      "readTime": 5,
+      "featured": false,
+      "trending": true,
+      "views": 18920,
+      "tags": [
+        "Bitcoin",
+        "Crypto",
+        "Blockchain",
+        "Investment"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Breakthrough in Quantum Computing Promises New Era of Innovation",
+      "slug": "quantum-computing-breakthrough",
+      "excerpt": "Scientists announce major advancement in quantum error correction, bringing practical quantum computers closer to reality.",
+      "content": "Scientists announce major advancement in quantum error correction, bringing practical quantum computers closer to reality and opening new possibilities for scientific research and commercial applications.\n\nThe breakthrough addresses one of the fundamental challenges in quantum computing: maintaining the stability of quantum states long enough to perform meaningful calculations. The new technique reduces error rates by orders of magnitude compared to previous approaches.\n\nTechnology companies and research institutions are racing to capitalize on the advancement, with several announcing accelerated timelines for their quantum computing programs. The implications span multiple industries, from drug discovery to financial modeling.\n\nExperts caution that significant challenges remain before quantum computers can tackle problems beyond the reach of classical systems, but the progress represents an important step forward.",
+      "category": "Technology",
+      "image": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=800",
+      "author": {
+        "name": "Dr. Rachel Green",
+        "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100",
+        "bio": "Science & Technology Editor"
+      },
+      "publishedAt": "2024-12-17T12:00:00Z",
+      "readTime": 8,
+      "featured": false,
+      "trending": false,
+      "views": 7650,
+      "tags": [
+        "Quantum",
+        "Science",
+        "Innovation",
+        "Computing"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Housing Market Shows Signs of Cooling After Two-Year Boom",
+      "slug": "housing-market-cooling",
+      "excerpt": "Home prices stabilize as inventory increases and mortgage rates remain elevated, offering relief to buyers.",
+      "content": "Home prices stabilize as inventory increases and mortgage rates remain elevated, offering relief to buyers who have struggled to find affordable options in recent years.\n\nThe shift in market dynamics is particularly notable in previously overheated metropolitan areas, where prices had risen by 40% or more during the pandemic. Sellers are now facing longer listing times and may need to adjust expectations.\n\nReal estate experts point to several factors driving the change, including the impact of remote work policies on housing preferences and demographic shifts as millennials enter their prime home-buying years.\n\nThe rental market continues to show strength, with apartment construction reaching multi-decade highs in response to sustained demand.",
+      "category": "Economy",
+      "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800",
+      "author": {
+        "name": "Jennifer Martinez",
+        "avatar": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=100",
+        "bio": "Real Estate Correspondent"
+      },
+      "publishedAt": "2024-12-16T09:00:00Z",
+      "readTime": 5,
+      "featured": false,
+      "trending": false,
+      "views": 6230,
+      "tags": [
+        "Housing",
+        "Real Estate",
+        "Economy",
+        "Mortgage"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Major Sports League Announces Revolutionary Streaming Partnership",
+      "slug": "sports-streaming-partnership",
+      "excerpt": "The landmark deal signals a dramatic shift in how fans will consume live sports content.",
+      "content": "The landmark deal signals a dramatic shift in how fans will consume live sports content, with streaming platforms set to become the primary destination for major sporting events.\n\nThe multi-billion dollar agreement represents the largest media rights deal in sports history and reflects the growing importance of digital platforms in reaching younger audiences. Traditional broadcasters face increasing pressure as viewership continues to migrate online.\n\nThe partnership includes innovative features such as interactive viewing experiences, multiple camera angles, and real-time statistics overlays. Fans will also have access to exclusive behind-the-scenes content.\n\nIndustry analysts expect other leagues to follow suit, potentially reshaping the entire sports media landscape in the coming years.",
+      "category": "Sports",
+      "image": "https://images.unsplash.com/photo-1461896836934- voices-of-the-night-wbr-3.jpg?w=800",
+      "author": {
+        "name": "Chris Anderson",
+        "avatar": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100",
+        "bio": "Sports Media Reporter"
+      },
+      "publishedAt": "2024-12-16T15:00:00Z",
+      "readTime": 4,
+      "featured": false,
+      "trending": false,
+      "views": 5420,
+      "tags": [
+        "Sports",
+        "Streaming",
+        "Media",
+        "Entertainment"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Technology",
+      "slug": "technology",
+      "count": 2
+    },
+    {
+      "id": 2,
+      "name": "Markets",
+      "slug": "markets",
+      "count": 1
+    },
+    {
+      "id": 3,
+      "name": "Business",
+      "slug": "business",
+      "count": 1
+    },
+    {
+      "id": 4,
+      "name": "Crypto",
+      "slug": "crypto",
+      "count": 1
+    },
+    {
+      "id": 5,
+      "name": "World",
+      "slug": "world",
+      "count": 1
+    },
+    {
+      "id": 6,
+      "name": "Economy",
+      "slug": "economy",
+      "count": 1
+    },
+    {
+      "id": 7,
+      "name": "Sports",
+      "slug": "sports",
+      "count": 1
+    }
+  ],
+  "breakingNews": [
+    "Breaking: Federal Reserve maintains interest rates, signals potential cuts in 2025",
+    "Tech stocks surge as major earnings beat expectations across the board",
+    "Oil prices stabilize after OPEC+ announces production adjustments",
+    "Bitcoin crosses $100,000 milestone amid institutional buying surge",
+    "Global shipping disruptions ease as Red Sea tensions de-escalate",
+    "Major merger announced between two leading pharmaceutical companies"
+  ],
+  "marketData": [
+    {
+      "id": 1,
+      "symbol": "BTC",
+      "name": "Bitcoin",
+      "value": 102450.3,
+      "change": 3.24,
+      "positive": true
+    },
+    {
+      "id": 2,
+      "symbol": "ETH",
+      "name": "Ethereum",
+      "value": 3890.15,
+      "change": 2.18,
+      "positive": true
+    },
+    {
+      "id": 3,
+      "symbol": "SPY",
+      "name": "S&P 500",
+      "value": 5125.4,
+      "change": 0.85,
+      "positive": true
+    },
+    {
+      "id": 4,
+      "symbol": "AAPL",
+      "name": "Apple",
+      "value": 198.5,
+      "change": -0.42,
+      "positive": false
+    },
+    {
+      "id": 5,
+      "symbol": "GOOGL",
+      "name": "Google",
+      "value": 175.2,
+      "change": 1.56,
+      "positive": true
+    },
+    {
+      "id": 6,
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "value": 425.8,
+      "change": 0.95,
+      "positive": true
+    }
+  ]
+}
